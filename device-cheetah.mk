@@ -36,12 +36,6 @@ PRODUCT_PACKAGES += \
     SettingsOverlayGP4BC \
     SystemUIGoogleOverlayVendorCheetah
 
-PRODUCT_PACKAGES += \
-    ApertureOverlayCheetah
-
-# PowerShare
-include hardware/google/pixel/powershare/device.mk
-
 # Preinstalled packages
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/sysconfig/preinstalled-packages-prebuilt-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-prebuilt-product.xml \
@@ -54,9 +48,6 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/$(DEVICE_CODENAME)/vendor.prop
 # Recovery
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/recovery/init.recovery.device.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.cheetah.rc
-
-PRODUCT_PACKAGES += \
-    init.recovery.cheetah.touch.rc
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
